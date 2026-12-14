@@ -1,0 +1,18 @@
+{
+  "kind": "higher_lower",
+  "key": "speed_kmh|ro-784|at-1285",
+  "title": "Higher or lower: CFR Călători diesel 69 vs StLB VL 25 (top speed)",
+  "trains": [
+    "ro-784",
+    "at-1285"
+  ],
+  "alt_texts": [
+    "Question: is the top speed of the StLB VL 25 higher or lower than the CFR Călători diesel 69?",
+    "Answer: LOWER. StLB VL 25: 40 km/h."
+  ],
+  "files": [
+    "slide_1.jpg",
+    "slide_2.jpg"
+  ],
+  "instagram_media_id": null
+}
